@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="God's Own Connection connects people worldwide with professionals, jobs, services and products.">
+<title>God's Own Connection | Worldwide Connections</title>
+<style>
+:root{--ink:#111827;--muted:#667085;--gold:#d5a63b;--gold2:#f4dfaa;--paper:#f7f8fa;--line:#e7e9ee;--white:#fff;--navy:#101827}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#101827;color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #263247}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 0}.brand{font-weight:900;letter-spacing:.4px;font-size:17px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:18px;font-size:13px;color:#e5e7eb}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;color:white;border:0;font-size:24px}
+.hero{background:radial-gradient(circle at 80% 20%,#29354a 0,#101827 46%,#0b1220 100%);color:#fff;padding:66px 0 52px}
+.eyebrow{color:var(--gold2);font-weight:800;letter-spacing:2px;font-size:11px;text-transform:uppercase}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:13px 0;max-width:760px}.hero p{color:#d0d5dd;max-width:650px;line-height:1.65}
+.searchbar{display:flex;gap:8px;background:#fff;padding:7px;border-radius:13px;max-width:760px;margin-top:25px}.searchbar input{border:0;outline:0;flex:1;min-width:0;padding:12px;color:#111}.btn{border:0;border-radius:9px;background:var(--gold);color:#171717;padding:12px 17px;font-weight:800;cursor:pointer}.btn:hover{filter:brightness(.96)}.btn.dark{background:#172033;color:#fff}.btn.outline{background:white;border:1px solid var(--line);color:var(--ink)}
+.notice{font-size:12px;color:#d0d5dd;margin-top:13px}
+section{padding:42px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}.sectionhead h2{font-size:25px;margin:0}.sectionhead p{margin:6px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.category,.tile,.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:15px}
+.category{padding:19px;cursor:pointer;transition:.18s}.category:hover{transform:translateY(-3px);border-color:var(--gold)}.emoji{font-size:27px}.category h3{font-size:15px;margin:10px 0 5px}.category p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{padding:18px}.tile h3{margin:0 0 7px;font-size:16px}.tile p{font-size:13px;color:var(--muted);line-height:1.55}.tile .btn{margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{padding:19px}.stat strong{display:block;font-size:24px;color:#9a701a}.stat span{font-size:12px;color:var(--muted)}
+.banner{background:#172033;color:#fff;border-radius:18px;padding:25px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner p{color:#d0d5dd;font-size:13px;line-height:1.5;max-width:600px}
+footer{background:#101827;color:#d0d5dd;padding:30px 0;margin-top:25px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer small{color:#98a2b3}
+.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal.show{display:flex}.dialog{background:white;border-radius:17px;padding:22px;width:min(520px,100%);max-height:90vh;overflow:auto}.dialogtop{display:flex;justify-content:space-between;align-items:center}.x{border:0;background:#f1f2f4;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}.field{margin:13px 0}.field label{display:block;font-size:12px;font-weight:800;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #d9dde5;border-radius:9px;padding:11px;background:white}.field textarea{min-height:90px;resize:vertical}.small{font-size:11px;color:var(--muted);line-height:1.5}.empty{display:none;text-align:center;padding:25px;color:var(--muted);background:#fff;border:1px dashed #ccd2dc;border-radius:12px}
+@media(max-width:760px){.navlinks{display:none;position:absolute;top:58px;left:0;right:0;background:#101827;padding:18px;flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.grid{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:48px 0 40px}.sectionhead{align-items:start;flex-direction:column}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.searchbar{flex-direction:column}.searchbar .btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span>GOD'S OWN</span> CONNECTION</a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav class="navlinks" id="navLinks"><a href="#categories">Categories</a><a href="#professionals">Professionals</a><a href="#pricing">Pricing</a><a href="#jobs">Jobs</a><a href="#marketplace">Marketplace</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <div class="eyebrow">One platform. A world of opportunities.</div>
+  <h1>Find talent. Find work.<br><span style="color:var(--gold)">Connect worldwide.</span></h1>
+  <p>Discover professionals, job opportunities, services and products from around the world. Every enquiry is coordinated by God's Own Connection.</p>
+  <div class="searchbar"><input id="searchInput" type="search" placeholder="Search developers, designers, jobs, products..."><button class="btn" id="searchBtn">Search</button></div>
+  <div class="notice">A managed marketplace: clients contact our team first. We coordinate communication with the selected provider or seller.</div>
+</div></div>
+
+<section id="categories"><div class="wrap">
+  <div class="sectionhead"><div><h2>Explore professional categories</h2><p>Choose a category to explore the type of people and services you need.</p></div></div>
+  <div class="grid" id="categoryGrid">
+    <article class="category" data-search="website developers web design coding"><div class="emoji">🌐</div><h3>Website Developers</h3><p>Find people to build, improve and maintain websites.</p></article>
+    <article class="category" data-search="logo designers graphic design branding"><div class="emoji">🎨</div><h3>Logo Designers</h3><p>Discover creative designers for logos and brand identity.</p></article>
+    <article class="category" data-search="house planners architects building plans"><div class="emoji">🏠</div><h3>House Planners</h3><p>Connect with house planners, architects and draftspeople.</p></article>
+    <article class="category" data-search="app developers mobile apps software"><div class="emoji">📱</div><h3>App Developers</h3><p>Find developers for mobile apps and software projects.</p></article>
+    <article class="category" data-search="job creation employers recruiters vacancies"><div class="emoji">💼</div><h3>Job Creators</h3><p>Employers can submit vacancies and opportunities.</p></article>
+    <article class="category" data-search="job seekers employment cv applicants"><div class="emoji">🤝</div><h3>Job Seekers</h3><p>People can submit their details and apply for opportunities.</p></article>
+  </div>
+  <div class="empty" id="noResults">No matching category found. Try another search.</div>
+</div></section>
+
+
+<section id="professionals"><div class="wrap">
+  <div class="sectionhead"><div><h2>Meet our professionals</h2><p>Anonymous portfolio profiles. Contact details and personal identities are kept private.</p></div></div>
+  <div class="tiles">
+    <article class="tile">
+      <div style="display:flex;align-items:center;gap:12px"><div style="width:66px;height:66px;border-radius:12px;background:#e9edf3;display:grid;place-items:center;font-size:28px">👨🏽‍💻</div><div><strong>Professional GOC-0001</strong><div class="small">Website Developer</div></div></div>
+      <p><strong>Country:</strong> Shown after profile approval<br><strong>Experience:</strong> Added by the professional<br><strong>Estimated price:</strong> Set after reviewing the request</p>
+      <button class="btn" data-enquiry="Request contact with professional GOC-0001">Request through GOC</button>
+    </article>
+    <article class="tile">
+      <div style="display:flex;align-items:center;gap:12px"><div style="width:66px;height:66px;border-radius:12px;background:#e9edf3;display:grid;place-items:center;font-size:28px">🎨</div><div><strong>Professional GOC-0002</strong><div class="small">Logo Designer</div></div></div>
+      <p><strong>Country:</strong> Shown after profile approval<br><strong>Experience:</strong> Added by the professional<br><strong>Estimated price:</strong> Set after reviewing the request</p>
+      <button class="btn" data-enquiry="Request contact with professional GOC-0002">Request through GOC</button>
+    </article>
+    <article class="tile">
+      <div style="display:flex;align-items:center;gap:12px"><div style="width:66px;height:66px;border-radius:12px;background:#e9edf3;display:grid;place-items:center;font-size:28px">🏠</div><div><strong>Professional GOC-0003</strong><div class="small">House Planner</div></div></div>
+      <p><strong>Country:</strong> Shown after profile approval<br><strong>Experience:</strong> Added by the professional<br><strong>Estimated price:</strong> Set after reviewing the request</p>
+      <button class="btn" data-enquiry="Request contact with professional GOC-0003">Request through GOC</button>
+    </article>
+  </div>
+  <p class="small" style="margin-top:12px">Illustrative layout only — these are not real registered professionals. Approved profiles will show a unique GOC ID, selected country, experience and approved portfolio images only.</p>
+</div></section>
+
+
+<section id="pricing" style="background:#fff"><div class="wrap">
+  <div class="sectionhead"><div><h2>Clear estimates. Final quotes through our team.</h2><p>Where available, profiles can show an indicative price or starting range. The final quotation is confirmed by God's Own Connection after checking the client's requirements with the provider.</p></div></div>
+  <div class="tiles">
+    <div class="tile"><h3>Indicative prices</h3><p>Help clients understand the likely cost. Estimates are not guaranteed offers and may change with project scope, location, delivery and materials.</p></div>
+    <div class="tile"><h3>Private negotiation</h3><p>Clients send their requirements to our team. We contact the provider and relay questions, offers and responses without sharing private contact details.</p></div>
+    <div class="tile"><h3>Confirmed quotation</h3><p>Before work or purchase begins, the client receives the confirmed scope, total price, timeline, fees and payment terms through God's Own Connection.</p></div>
+  </div>
+</div></section>
+
+<section id="how" style="background:#eef0f4"><div class="wrap">
+  <div class="sectionhead"><div><h2>How God's Own Connection works</h2><p>One central point of contact for clients and providers.</p></div></div>
+  <div class="tiles">
+    <div class="tile"><h3>1. Send your request</h3><p>Tell our team what service, job or product you are looking for using the website enquiry form or WhatsApp.</p></div>
+    <div class="tile"><h3>2. We coordinate</h3><p>Our administrator reviews the request, contacts suitable providers and passes messages between both sides.</p></div>
+    <div class="tile"><h3>3. Follow the progress</h3><p>Our team follows up and helps coordinate the next steps. Any fees and terms are explained before a transaction.</p></div>
+  </div>
+</div></section>
+
+<section id="jobs"><div class="wrap">
+  <div class="sectionhead"><div><h2>Jobs and opportunities</h2><p>Employers and job seekers can submit details through our team.</p></div></div>
+  <div class="tiles">
+    <div class="tile"><h3>For employers</h3><p>Submit a vacancy, describe the role and tell us how applicants should be considered.</p><button class="btn" data-enquiry="Post a job">Post a job</button></div>
+    <div class="tile"><h3>For job seekers</h3><p>Tell us about your skills, experience and the type of work you are looking for.</p><button class="btn" data-enquiry="Find a job">Find a job</button></div>
+    <div class="tile"><h3>For professionals</h3><p>Introduce your services and portfolio so our team can consider you for client requests.</p><button class="btn" data-enquiry="Register as a professional">Register as a professional</button></div>
+  </div>
+</div></section>
+
+<section id="marketplace" style="background:#eef0f4"><div class="wrap">
+  <div class="sectionhead"><div><h2>Worldwide sellers market</h2><p>Individuals and businesses can enquire about listing products for customers worldwide.</p></div></div>
+  <div class="tiles">
+    <div class="tile"><h3>🛍️ Sell a product</h3><p>Submit your product details, price, location and photos for review by our team.</p><button class="btn" data-enquiry="List a product for sale">Become a seller</button></div>
+    <div class="tile"><h3>🔎 Find a product</h3><p>Tell us what you need and where it should be delivered. We will coordinate with sellers.</p><button class="btn" data-enquiry="Find a product">Find a product</button></div>
+    <div class="tile"><h3>⭐ Promote your business</h3><p>Ask about featured listings and promotional opportunities on the platform.</p><button class="btn" data-enquiry="Promote my business">Promote my business</button></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sectionhead"><div><h2>Growing with our community</h2><p>Verified platform statistics will appear here as real activity is recorded.</p></div></div>
+  <div class="stats"><div class="stat"><strong>Worldwide</strong><span>Platform reach</span></div><div class="stat"><strong>Open</strong><span>To individual sellers</span></div><div class="stat"><strong>Open</strong><span>To professionals</span></div><div class="stat"><strong>Managed</strong><span>Central communication</span></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="banner"><div><h2 style="margin:0">Need help finding the right connection?</h2><p>Send your request to God's Own Connection. Our team will coordinate with the relevant person and get back to you.</p></div><div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn" data-enquiry="General enquiry">Message our team</button><a class="btn dark" href="tel:+260970432567">Call our team</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>GOD'S OWN CONNECTION</strong><p><small>Connecting people, skills, opportunities and products worldwide.</small></p></div><div><a href="#contact">Contact our team</a><p><small>No public phone numbers, email addresses, full names or direct contact links. All communication is coordinated through the platform administrator.</small></p></div></div></footer>
+
+<div class="modal" id="enquiryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="dialog">
+  <div class="dialogtop"><h2 id="modalTitle">Send an enquiry</h2><button class="x" id="closeModal" aria-label="Close">×</button></div>
+  <p class="small">Your request goes to God's Own Connection first. Public profiles use a unique ID, country, experience and approved work samples only. Client and provider contact details are private and are never displayed to each other. Do not include passwords, bank PINs or other confidential information.</p>
+  <form id="enquiryForm">
+   <div class="field"><label for="requestType">What do you need?</label><select id="requestType"><option>General enquiry</option><option>Website developer</option><option>Logo designer</option><option>House planner</option><option>App developer</option><option>Post a job</option><option>Find a job</option><option>Register as a professional</option><option>Request a price estimate</option><option>List a product for sale</option><option>Find a product</option><option>Promote my business</option></select></div>
+   <div class="field"><label for="fullName">Your name</label><input id="fullName" required placeholder="Enter your name"></div>
+   <div class="field"><label for="country">Country</label><input id="country" required placeholder="Your country"></div>
+   <div class="field"><label for="reply">Your email or phone number</label><input id="reply" required placeholder="How can our team reply?"></div>
+   <div class="field"><label for="details">Describe your request</label><textarea id="details" required placeholder="Tell us what you need..."></textarea></div>
+   <button class="btn" type="submit" style="width:100%">Send request to our team on WhatsApp</button>
+   <p class="small">This starter sends the enquiry to the administrator's WhatsApp. A private, shared website inbox and automatic tracking require a secure backend, which is the next development stage.</p>
+  </form>
+ </div>
+</div>
+<script>
+const ADMIN_WHATSAPP = "260970432567"; // Existing administrator WhatsApp contact from the starter project.
+const modal=document.getElementById('enquiryModal');
+function openEnquiry(type){document.getElementById('requestType').value=type;modal.classList.add('show')}
+document.querySelectorAll('[data-enquiry]').forEach(b=>b.addEventListener('click',()=>openEnquiry(b.dataset.enquiry)));
+document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('show'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.getElementById('enquiryForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const message=`GOD'S OWN CONNECTION — NEW ENQUIRY\n\nRequest: ${v('requestType')}\nName: ${v('fullName')}\nCountry: ${v('country')}\nReply contact: ${v('reply')}\nDetails: ${v('details')}\n\nPlease confirm receipt.`;
+ window.open(`https://wa.me/${ADMIN_WHATSAPP}?text=${encodeURIComponent(message)}`,'_blank','noopener');
+});
+document.getElementById('searchBtn').addEventListener('click',filterCategories);
+document.getElementById('searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')filterCategories()});
+function filterCategories(){const q=document.getElementById('searchInput').value.toLowerCase().trim();let count=0;document.querySelectorAll('.category').forEach(card=>{const show=!q||card.dataset.search.includes(q)||card.innerText.toLowerCase().includes(q);card.style.display=show?'':'none';if(show)count++});document.getElementById('noResults').style.display=count?'none':'block';document.getElementById('categories').scrollIntoView({behavior:'smooth'})}
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+</script>
+</body></html>
